@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlitos Company</title>
+        <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="main-header p-[8px]">
+        <div class="logo-icon"></div>
+        <nav class="flex"></nav>
+            <a class="border p-[4px] rounded" href="#home-page">Home</a>
+            <a class="border p-[4px] rounded" href="#our-profile-page">Our Profile</a>
+            <a class="border p-[4px] rounded" href="#portfolio-page">Portfolio</a>
+            <a class="border p-[4px] rounded" href="#message-us-page">Message Us</a>
+        </nav>
+
+    </header>
+    <hr />
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home-page" class="min-h-[500px] p-8">
+            <h1 class="text-xl font-bold" id="welcome-speech">Welcome</h1>
+            <p class="mt-2">ini adalah website latihan pertamaku.</p>
+        </section>
+
+        <hr />
+
+        <hr />
+
+        <!-- Portfolio Page -->
+        <section id="portfolio-page" class="min-h-[500px] p-8">
+            <h2 class="text-xl font-bold">Our Headquarter</h2>
+            <center><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Putih_%28angdes_kepanjen%29.svg/960px-Putih_%28angdes_kepanjen%29.svg.png" width="200px"  height="200px"/> </center>
+            <center> <h1> <b> Palangka Raya</b> </h1> </center>
+        </section>
+
+        <hr />
+
+        <!-- Message Us Page -->
+        <section id="message-us-page" class="min-h-[500px] p-8">
+            <header>
+                <h2 class="text-xl font-bold">Message Us</h2>
+            </header>
+
+            <form>
+                <label>Nama :</label>
+                <input type="text" placeholder="Tulis nama anda...."/>
+                <br/>
+                <label>Tanggal Lahir :</label>
+                <input type="date" />
+                <br/>
+                <label>Jenis Kelamin :</label>
+                <input type="radio"
+                value="Laki-laki" name="jenis-jenis kelamin"> Laki-laki  
+                <input type="radio"
+                value="Perempuan" name="jenis-jenis kelamin"> Perempuan
+                <br/>
+                <label>Pesan :</label>
+                <br/>
+                <textarea rows="5" cols="40"
+                placeholder="Tulis pesan disini..."></textarea>
+                <br/>
+                <input type="submit" value="Submit" />
+                
+            </form>
+        </section>
+    </main>
+
+    <hr />
+
+    <!-- Footer Content -->
+    <footer>
+        <span> @2025 Carlitos Company</span>
+    </footer>
+
+    <!-- Javascript External -->
+    <script src="js/script.js"></script>
+</body>
+</html>
